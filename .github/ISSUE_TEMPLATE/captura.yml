@@ -1,0 +1,94 @@
+name: Windows capture
+description: Submit a sanitized Windows performance summary
+title: "[capture] CPU / GPU / run ID"
+labels:
+  - windows-capture
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Informe a configuração de CPU e GPU antes de enviar resultados. Use apenas resumos sanitizados. Não anexe executáveis, dumps, ETL, logs brutos, vídeos ou arquivos do jogo.
+  - type: input
+    id: run_id
+    attributes:
+      label: Run ID
+      placeholder: PC-01-B
+    validations:
+      required: true
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU fabricante e modelo
+      placeholder: AMD Ryzen 7 5700X
+    validations:
+      required: true
+  - type: input
+    id: cpu_topology
+    attributes:
+      label: Núcleos e threads
+      placeholder: "8 cores / 16 threads"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU fabricante e modelo
+      placeholder: AMD Radeon RX 9060
+    validations:
+      required: true
+  - type: input
+    id: memory
+    attributes:
+      label: RAM instalada e VRAM (ou N/D)
+      placeholder: "32 GB RAM / 16 GB VRAM"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows edition e build
+    validations:
+      required: true
+  - type: input
+    id: driver
+    attributes:
+      label: Driver gráfico e data/versão
+    validations:
+      required: true
+  - type: input
+    id: graphics_api
+    attributes:
+      label: API gráfica indicada (ou N/D)
+      placeholder: D3D12
+    validations:
+      required: true
+  - type: input
+    id: capture_tool
+    attributes:
+      label: Ferramenta de métricas e versão
+      placeholder: PresentMon 2.x
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Etapa e opções visíveis
+      description: Resolução, preset, ray tracing, upscaler, V-Sync e limite de FPS.
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumo da sessão
+      description: Resultado, tempo até o menu, duração, FPS médio e métrica de FPS baixo conforme o rótulo da ferramenta, além de uso de CPU/GPU se disponível.
+    validations:
+      required: true
+  - type: checkboxes
+    id: sanitized
+    attributes:
+      label: Revisão de privacidade
+      options:
+        - label: Removi nomes, caminhos, contas, seriais e identificadores pessoais.
+          required: true
+        - label: Não anexei logs brutos, vídeos, screenshots, ETL, dumps, código ou arquivos do jogo.
+          required: true

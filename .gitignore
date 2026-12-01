@@ -1,0 +1,39 @@
+# Raw machine-specific logs and captures: keep local, never publish.
+*.etl
+*.dmp
+*.dump
+*.mdmp
+*.csv.raw
+raw-*.csv
+amd-metrics-*.csv
+presentmon-*.csv
+frameview-*.csv
+*.inspect.ndjson
+dxdiag*.txt
+msinfo*.txt
+capture*
+recording*
+video*
+*.mp4
+*.mkv
+*.mov
+*.png
+*.jpg
+*.jpeg
+
+# Game executables and packaged assets
+*.exe
+*.dll
+*.pak
+*.xvc
+*.xex
+*.xci
+*.nsp
+*.vpk
+*.spv
+*.dxil
+*.dxbc
+
+# Local workbooks/results (keep only the empty template in the repository)
+outputs/**/result*
+outputs/**/raw*
