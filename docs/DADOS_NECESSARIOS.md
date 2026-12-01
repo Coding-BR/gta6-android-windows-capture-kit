@@ -18,10 +18,11 @@ Não precisamos de endereço de função, disassembly, stack trace, conteúdo de
 
 ## Como enviar os resultados
 
-1. Preencha uma cópia da planilha ou use [sessao.csv](../templates/sessao.csv).
-2. Confira cada campo de texto e remova nome de usuário, caminho local, nome do computador, número de série, conta, e-mail e tokens.
-3. Publique somente os campos resumidos no modelo de [relato](../templates/relato.md).
-4. Não anexe os logs brutos ao repositório público. Se uma análise posterior precisar deles, combine um canal privado e revise o conteúdo antes de compartilhar.
+1. Preencha uma cópia da planilha ou copie os modelos em [templates/submission](../templates/submission/).
+2. Confira cada campo de texto e remova o nome de usuário do Windows, caminho local, nome do computador, número de série, conta, e-mail e tokens. O login público do GitHub é usado apenas na estrutura de pastas.
+3. Publique somente os campos resumidos usando a estrutura de pastas em [captures/README.md](../captures/README.md) e os arquivos em [templates/submission](../templates/submission/).
+4. O login público do GitHub identifica a pasta do contribuidor. Não use nome civil.
+5. Não anexe os logs brutos ao repositório público. Se uma análise posterior precisar deles, combine um canal privado e revise o conteúdo antes de compartilhar.
 
 Uma contribuição sem identificação de CPU, GPU e driver deve ser completada antes de abrir o pull request. Consulte [CONTRIBUTING.md](../CONTRIBUTING.md).
 

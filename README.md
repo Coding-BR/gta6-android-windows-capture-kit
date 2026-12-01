@@ -9,15 +9,15 @@ Este projeto comunitário não é afiliado à Rockstar Games ou à Take-Two Inte
 - [Execução no Windows](docs/EXECUCAO_WINDOWS.md): sequência de captura para AMD, NVIDIA, Intel ou outra GPU suportada.
 - [Dados necessários](docs/DADOS_NECESSARIOS.md): campos que ajudam a diagnosticar a execução e por que precisamos deles.
 - [Como contribuir](CONTRIBUTING.md): hardware obrigatório antes de enviar uma contribuição.
+- [Capturas por contribuidor](captures/README.md): pastas organizadas por login do GitHub e ID da execução.
 - [Planilha de captura](outputs/2026-12-01-windows-capture-kit/captura-windows.xlsx): modelo vazio para registrar sistema e sessões.
-- [CSV de sessão](templates/sessao.csv): alternativa simples para preencher e compartilhar somente valores resumidos.
-- [Modelo de relato](templates/relato.md): texto para enviar no repositório sem anexar dados brutos.
+- [Modelos de contribuição](templates/submission/): JSON do sistema, CSV por etapa e resumo em Markdown.
 
 ## O que a captura cobre
 
 O protocolo aceita qualquer CPU e GPU. Registra fabricante e modelo do processador e da placa gráfica, versões dos drivers, configurações visíveis do jogo, tempo até o menu, resultado da sessão e métricas disponíveis na ferramenta escolhida. Uma comparação opcional entre duas resoluções pode indicar se a execução reage à carga gráfica.
 
-Isso ajuda a localizar gargalos de desempenho e a definir uma referência observável. Não revela, por si só, formatos internos do jogo, código, dados de memória ou detalhes de uma implementação Xbox. Não é prova de inicialização no Android.
+Isso ajuda a localizar gargalos de desempenho e a definir uma referência observável. Não revela, por si só, formatos internos do jogo, código, dados de memória ou detalhes de uma implementação Xbox. Este repositório não coleta traces de chamadas internas e não é prova de inicialização no Android.
 
 ## Privacidade e escopo
 

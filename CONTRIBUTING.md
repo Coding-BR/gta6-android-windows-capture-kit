@@ -22,8 +22,10 @@ Esses campos aparecem na planilha e no modelo de relato. Use `N/D` quando o driv
 1. Abra uma issue usando o formulário **Windows capture** e informe CPU, GPU, Windows, driver e ferramenta de métricas.
 2. Execute a sessão seguindo [EXECUCAO_WINDOWS.md](docs/EXECUCAO_WINDOWS.md).
 3. Preencha o resumo sanitizado. Não comite o CSV bruto, DxDiag, vídeo, screenshots, ETL, dumps, executáveis ou arquivos do jogo.
-4. No pull request, confirme novamente os campos obrigatórios e indique se os dados são de referência, menu, gameplay ou comparação 720p.
-5. Aguarde revisão antes de mesclar a contribuição.
+4. Salve o resumo em `captures/<prefixo>/<github-login>/<capture-id>/`. Use os dois primeiros caracteres do login em minúsculas como prefixo. Exemplo: `captures/co/coding-br/20261201-pc01-01/`.
+5. Atualize `captures/<prefixo>/<github-login>/index.csv` com uma linha por etapa medida. Esse índice separado por dono reduz conflitos entre contribuições simultâneas.
+6. No pull request, confirme novamente CPU, GPU e driver, indique a pasta da captura e diga se os dados são de referência, menu, gameplay ou comparação 720p.
+7. Aguarde revisão antes de mesclar a contribuição.
 
 ## Dados proibidos neste repositório
 
@@ -32,3 +34,5 @@ Não envie conteúdo de memória, endereços privados, disassembly, código de j
 ## Identificadores
 
 Use IDs neutros como `PC-01` e `RUN-01`. Não use nome do computador, nome de usuário, caminho de arquivos, número de série, conta ou e-mail.
+
+O identificador de diretório é o **login público do GitHub**, normalizado para minúsculas. Não use nome civil. O GitHub registra a autoria da issue e do pull request; inclua somente o login público na pasta de dados.

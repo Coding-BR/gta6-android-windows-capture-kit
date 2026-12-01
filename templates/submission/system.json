@@ -1,0 +1,33 @@
+{
+  "github_login": "",
+  "capture_id": "",
+  "date_local": "",
+  "windows": {
+    "edition": "",
+    "build": "",
+    "directx": ""
+  },
+  "cpu": {
+    "vendor": "",
+    "model": "",
+    "cores": "",
+    "threads": ""
+  },
+  "gpu": {
+    "vendor": "",
+    "model": "",
+    "driver_version_date": "",
+    "dedicated_vram_gb": "N/D"
+  },
+  "system_memory_gb": "",
+  "graphics_api_reported": "N/D",
+  "display": {
+    "resolution": "",
+    "refresh_rate_hz": ""
+  },
+  "metrics_tool": {
+    "name": "",
+    "version": ""
+  },
+  "game_version_visible": "N/D"
+}

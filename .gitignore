@@ -11,9 +11,10 @@ frameview-*.csv
 *.inspect.ndjson
 dxdiag*.txt
 msinfo*.txt
-capture*
-recording*
-video*
+capture-*.csv
+recording-*.csv
+video-*.mp4
+video-*.mkv
 *.mp4
 *.mkv
 *.mov
